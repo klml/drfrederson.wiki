@@ -1,8 +1,12 @@
-Metainformation (template, comments, meta-description, title etc) can be defined in [yaml](http://www.yaml.org/spec/1.2/spec.html)
+Metainformation ([template](templates), comments, meta-description, title etc) can be [defined](Administration) in [yaml](http://www.yaml.org/spec/1.2/spec.html)
 
 * for __each page__ at the bottom of sourcefile after the `#meta#` (can be redefined in config 'ymlseparator').
 * or for each __directory__ in `config.yml` or for the whole site in `source/`.
 * and as fallback and for filepathes in `_drf/config.yml`.
+
+For 'each page' and 'directory' can be done also with [Webedit](Write).
+
+
 
 #### site wide
 
@@ -28,7 +32,7 @@ path
 Are used for every single page, overwrites `_drf/config.yml`.
 
 layout
-: template
+: used [template](templates)
 
 title and description
 : [HTML Title Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title) and meta description

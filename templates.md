@@ -5,17 +5,17 @@ Using [mustache](https://github.com/bobthecow/mustache.php), it is [logic-less i
 There are three bundle of data in the template:
 
 * *source* with raw content (e.g markdown) and [pathinfo](http://php.net/manual/de/function.pathinfo.php) from your sourcefile
-* *meta* with all nested [configuration](#configyml) from source directories and your page
+* *meta* with all nested [configuration](config) from source directories and your page
 * *content* contains all html, structured in __areas__, according [wai-aria landmarks](http://www.w3.org/TR/wai-aria/roles#landmark). Area sourcefiles are defined in config, only the area 'main' is the page prose itself.
 
-For [webedit](#Write) add the [HTML metatag](http://www.w3.org/wiki/HTML/Elements/meta) [dcterms.source](http://dublincore.org/documents/dcmi-terms/#terms-source) (referenced from [whatwg.org MetaExtensions](http://wiki.whatwg.org/wiki/MetaExtensions#Registered_Extensions) ) with the path to source (e.g. markdown) `source.websourcepath`.
+For [webedit](Write) add the [HTML metatag](http://www.w3.org/wiki/HTML/Elements/meta) [dcterms.source](http://dublincore.org/documents/dcmi-terms/#terms-source) (referenced from [whatwg.org MetaExtensions](http://wiki.whatwg.org/wiki/MetaExtensions#Registered_Extensions) ) with the path to source (e.g. markdown) `source.websourcepath`.
 
 ```
 <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
 <meta name="dcterms.source" content=""/>
 ```
 
-Existing templates
+## Existing templates
 
 * `template/skeleton.html` [getskeleton.com](http://www.getskeleton.com)
 * `template/plain.html` with nothing

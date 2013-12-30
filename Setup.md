@@ -7,7 +7,11 @@ The `_drf/`-directory is needed for changing content. The `make.php` has **no ro
 * .htaccess for the whole *_drf/*-directory. (Change existing .htaccess to a suitable [Basic access authentication](http://en.wikipedia.org/wiki/Basic_access_authentication))
 * use editing only on secure machines like your desktop or intranet and publish all without *_drf/* (e.g. `rsync --exclude=_drf/`)
 
+You can always [admin](Administration)
+
 Run `./make.sh` or [_drf/make.php](_drf/make.php) for the first run.
+
+And start [editing](Write) and [administration](Administration).
 
 ```
 cd DIRECTORY/
