@@ -2,7 +2,7 @@ Clone or [download](https://github.com/klml/drfrederson/archive/master.zip), cre
 Used libraries are included as [submodules](http://git-scm.com/book/en/Git-Tools-Submodules).
 
 The public site, where ever it is located (other server, CDN, etc), needs only html and assets (images, css, js) files.
-The `_drf/`-directory is needed for changing content. The `make.php` has **no role or user validation**, protect this against violaton:
+The `_drf/`-directory is needed for changing content. The `make.php` has **no role or user validation**, [protect this](security) against violaton:
 
 * .htaccess for the whole *_drf/*-directory. (Change existing .htaccess to a suitable [Basic access authentication](http://en.wikipedia.org/wiki/Basic_access_authentication))
 * use editing only on secure machines like your desktop or intranet and publish all without *_drf/* (e.g. `rsync --exclude=_drf/`)
