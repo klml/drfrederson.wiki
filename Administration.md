@@ -7,7 +7,6 @@ Sidebar, menues and other page-durable content is stored like a ''normal'' page 
 
 CSS and Javascript libraries are maintained in `lib/` as [submodule](http://git-scm.com/book/en/Git-Tools-Submodules)
 
-* [CSS-Mini-Reset](https://github.com/vladocar/CSS-Mini-Reset/)
 * [usefulclassroomphrases](https://github.com/klml/usefulclassroomphrases)
 * [skeleton](https://github.com/dhg/Skeleton)
 
