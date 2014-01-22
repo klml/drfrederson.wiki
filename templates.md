@@ -18,5 +18,6 @@ For [webedit](Write) add the [HTML metatag](http://www.w3.org/wiki/HTML/Elements
 ## Existing templates
 
 * `template/skeleton.html` [getskeleton.com](http://www.getskeleton.com)
+* `template/purecss.html` [purecss.io](http://purecss.io)
 * `template/plain.html` with nothing
 
