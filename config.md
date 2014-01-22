@@ -1,4 +1,3 @@
-
 ## Config
 For basic config values (filepathes, extensions) in `_drf/config.yml`.
 
@@ -14,8 +13,6 @@ metaseparator
 
 directory
 : filepath for templates, text-source and target for html.
-
-
 
 ## Meta
 
@@ -52,8 +49,17 @@ comment
 area
 : defines filepath for navigation, sidebar and footer; parts of the page always appear like the menu.
 
+css
+: additional css with `url` on a local or external file, or `inline` with direct `<style>` directives.
+
+js
+: additional js with `url` on a local or external file, or `inline` with direct `<script>` directives.
+
 d2c
 : [data2css](http://umija.org/howto:data2css) adds a class to html-body
 
 cssjsversion
 : versioning css and js
+
+
+Most meta values are in [example.md](https://github.com/klml/drfrederson/blob/master/source/drf/example.md)
