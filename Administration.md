@@ -5,12 +5,16 @@ Sidebar, menues and other page-durable content is stored like a ''normal'' page 
 
 ## Style and JS
 
+All [templates](templates) use external [cdnjs.com](http://cdnjs.com), you can use your own or local files.
+
 CSS and Javascript libraries are maintained in `lib/` as [submodule](http://git-scm.com/book/en/Git-Tools-Submodules)
 
 * [usefulclassroomphrases](https://github.com/klml/usefulclassroomphrases)
 * [skeleton](https://github.com/dhg/Skeleton)
 
 Additionally you can have css and js in your [template](templates) directory and local custom files in the `source`.
+
+And css and js with [config](config) (sitewide, per directory or on one page only)
 
 ### Custom
 
