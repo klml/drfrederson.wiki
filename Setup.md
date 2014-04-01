@@ -1,23 +1,35 @@
 Clone or [download](https://github.com/klml/drfrederson/archive/master.zip), create config from .example and create first version of site.
 Used libraries are included as [submodules](http://git-scm.com/book/en/Git-Tools-Submodules).
 
-The public site, where ever it is located (other server, CDN, etc), needs only html and assets (images, css, js) files.
-The `_drf/`-directory is needed for changing content. The `make.php` has **no role or user validation**, [protect this](security) against violaton.
-
 Run `./make.sh` or [_drf/make.php](_drf/make.php) for the first run.
 
-And start [editing](Write) and [administration](Administration).
 
 ```
 cd DIRECTORY/
 git clone https://github.com/klml/drfrederson.git ./
 git submodule init
 git submodule update 
-cp _drf/config.yml.example _drf/config.yml
 ./make.sh
+```
+
+The public site, where ever it is located (other server, CDN, etc), needs only html and assets (images, css, js) files.
+The `_drf/`-directory is needed for changing content. The `make.php` has **no role or user validation** and is locked be htaccess.
+
+For [web-editing](Write) and [web-administration](Administration).
+
+```
 echo 'AuthUserFile '"$( readlink -f _drf/.htpasswd  )" >> _drf/.htaccess
 htpasswd -c _drf/.htpasswd USERNAME
 ```
+
+Your local config:
+```
+cp _drf/config.global.yml _drf/config.local.yml
+```
+
+
+
+
 ### htaccess
 
 Configure your [.htaccess](.htaccess)
