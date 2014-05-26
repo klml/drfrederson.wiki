@@ -1,4 +1,3 @@
-
 Using [mustache](https://github.com/bobthecow/mustache.php), it is [logic-less in a religious way](http://upstatement.com/blog/2013/10/comparing-php-template-languages-for-wordpresss/), but you can use [mustache](http://mustache.github.io/) in JavaScript on your client.(TODO;)
 
 There are three bundle of data in the template:
@@ -16,8 +15,9 @@ For [webedit](Write) add the [HTML metatag](http://www.w3.org/wiki/HTML/Elements
 
 ## Existing templates
 
+* `template/kickstart.html` [HTML KickStart](http://www.99lime.com/elements/)
 * `template/skeleton.html` [getskeleton.com](http://www.getskeleton.com)
 * `template/purecss.html` [purecss.io](http://purecss.io)
 * `template/plain.html` with nothing
 
-All templates use external [cdnjs.com](http://cdnjs.com), you can use your own or local files.
+All templates [use](Administration) external [jsdelivr.com](http://www.jsdelivr.com).
