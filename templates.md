@@ -13,6 +13,8 @@ For [webedit](Write) add the [HTML metatag](http://www.w3.org/wiki/HTML/Elements
 <meta name="dcterms.source" content=""/>
 ```
 
+For additional html in head or body (trackingscripts e.g.) you have the areas ''additionalhead'' and ''additionalbody''.
+
 ## Existing templates
 
 * `template/kickstart.html` [HTML KickStart](http://www.99lime.com/elements/) (default by [global config](config))
