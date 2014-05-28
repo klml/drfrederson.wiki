@@ -8,9 +8,10 @@ cd DIRECTORY/
 git clone https://github.com/klml/drfrederson.git ./ --recursive
 ./make.sh
 ```
+## Enable web-editing
 
 The public site, where ever it is located (other server, CDN, etc), needs only html and assets (images, css, js) files.
-The `_drf/`-directory is needed for changing content. The `make.php` has **no role or user validation** and is locked be htaccess.
+The `_drf/`-directory is needed for changing content. The `make.php` has **no role or user validation** and is locked with htaccess __by default__.
 
 For [web-editing](Write) and [web-administration](Administration).
 
@@ -27,9 +28,9 @@ cp _drf/config.global.yml _drf/config.local.yml
 
 
 
-### htaccess
+## htaccess
 
-Configure your [.htaccess](.htaccess)
+By default the [.htaccess](.htaccess) handles the DirectoryIndex and the mapping the URL to the filename by geting the content from the `/html/` and removing `.html` extension.
 
 ```
 DirectoryIndex html/index.html  # startpage
