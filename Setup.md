@@ -3,12 +3,9 @@ Used libraries are included as [submodules](http://git-scm.com/book/en/Git-Tools
 
 Run `./make.sh` or [_drf/make.php](_drf/make.php) for the first run.
 
-
 ```
 cd DIRECTORY/
-git clone https://github.com/klml/drfrederson.git ./
-git submodule init
-git submodule update 
+git clone https://github.com/klml/drfrederson.git ./ --recursive
 ./make.sh
 ```
 
