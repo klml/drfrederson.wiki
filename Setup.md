@@ -1,14 +1,20 @@
-Clone or [download](https://github.com/klml/drfrederson/archive/master.zip), create config from .example and create first version of site.
+# Setup
+
+Clone, create config from .example and create first version of site.
 Used libraries are included as [submodules](http://git-scm.com/book/en/Git-Tools-Submodules).
 
 Run `./make.sh` or [_drf/make.php](_drf/make.php) for the first run.
 
+## command-line
+
 ```
 cd DIRECTORY/
 git clone https://github.com/klml/drfrederson.git ./ --recursive
-cp -r _drf/sourcedefault source
+cp -r _drf/sourcedefault source 
+cp _drf/config.global.yml _drf/config.local.yml
 ./make.sh
 ```
+
 ## Enable web-editing
 
 The public site, where ever it is located (other server, CDN, etc), needs only html and assets (images, css, js) files.
