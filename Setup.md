@@ -6,6 +6,7 @@ Run `./make.sh` or [_drf/make.php](_drf/make.php) for the first run.
 ```
 cd DIRECTORY/
 git clone https://github.com/klml/drfrederson.git ./ --recursive
+cp -r _drf/sourcedefault source
 ./make.sh
 ```
 ## Enable web-editing
