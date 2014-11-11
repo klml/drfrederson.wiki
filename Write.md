@@ -8,7 +8,9 @@ All source code for content is stored in ''source/''. You can write files in
 Edit your website in different ways:
 
 * edit source files direct on the __filesystem__ and with your favourite text-editor. After editing call `./make.sh` in your CLI.
-* __webedit__ with the edit button on the page. After 'save' the single page will be created. If data2css (d2c) class `noedit` is set, webedit is veiled, but not prevented,
+* __webedit__ with the edit button on the page. After 'save' the single page will be created. If data2css (d2c) class `noedit` is set, webedit is veiled, but not prevented. You can use;
+  * with WYSIWYW-[editor](https://github.com/lepture/editor)
+  * plain textarea
 * receive changes via __git__ (or other __DCVS__) and update the source and call make.php manually or with a hook.
 
 There is __no__ file and assethandling, just upload pictures and files in the target directory. There is no reason why a static-site-generator should copy files around. And if you wish some filehandling like renaming, image resizing and cropping, use a specialized software:
