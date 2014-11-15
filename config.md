@@ -14,6 +14,7 @@ metaseparator
 directory
 : filepath for templates, text-source and target for html.
 
+
 ## Meta
 
 Metainformation ([template](templates), comments, meta-description, title etc) can be [defined](Administration) in [yaml](http://www.yaml.org/spec/1.2/spec.html)
@@ -30,7 +31,6 @@ pagetitle
 siteTitle
 : also used in html title, but for the whole site 
 
-
 description
 : meta description
 
@@ -38,10 +38,11 @@ description
 baseurl
 : root url *http://example.com* or *http://example.com/mypage* for absolute URL inside the html. Works also with relative (leave empty).
 
+jsdelivrdomain
+: all JS-libraries are loadedwith [jsdelivr.com](http://www.jsdelivr.com), but of course you can setup up your own jsdelivr-fork. (or use another lib source)
 
 template
 : used [template](templates)
-
 
 comment
 : allow comments TODO
@@ -54,6 +55,12 @@ css
 
 js
 : additional js with `url` on a local or external file, or `inline` with direct `<script>` directives.
+
+jquery
+: similar to `js` - `inline`, but with the standard jQuery document.ready (e.g `"$('.fancybox').fancybox();"`)
+
+jsdelivr
+: load JS-libraries from [jsdelivr.com](http://www.jsdelivr.com) in a  [single HTTP request](https://github.com/jsdelivr/jsdelivr/#load-multiple-files-with-single-http-request). Seperate with and use a leading `,` (e.g  `",fancybox"`)
 
 d2c
 : [data2css](http://umija.org/howto:data2css) adds a class to html-body
