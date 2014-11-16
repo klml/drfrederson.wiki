@@ -33,4 +33,4 @@ For 'each page' and 'directory' can be done also with [Webedit](Write).
 * __cssjsversion__: versioning css and js
 
 
-Most meta values are in [example.md](https://github.com/klml/drfrederson/blob/master/source/drf/example.md)
+Most meta values are in [example.md](https://github.com/klml/drfrederson/blob/master/examples/source/drf/example.md)
