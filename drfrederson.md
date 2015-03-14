@@ -1,4 +1,4 @@
-A simple static site generator powered by PHP, __[YAML-config](config)__, Markdown and __[mustache templates](templates)__.
+A simple static site generator powered by PHP, __[YAML-config](config)__, Markdown ([extra](https://michelf.ca/projects/php-markdown/extra/)) and __[mustache templates](templates)__.
 
 
 There are many other and better [staticsitegenerators](http://staticsitegenerators.net), but I searched for this features and did not found:
