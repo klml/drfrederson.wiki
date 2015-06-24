@@ -31,7 +31,7 @@ htpasswd -c _drf/.htpasswd USERNAME
 
 ## htaccess
 
-By default the [.htaccess](.htaccess) handles the DirectoryIndex and the mapping the URL to the filename by geting the content from the `/html/` and removing `.html` extension.
+By default the [.htaccess](.htaccess) handles the DirectoryIndex and the mapping the URL to the filename by getting the content from the `/html/` and removing `.html` extension, to [keep the file extension on the file, but refer to the web resource without it.](http://www.w3.org/Provider/Style/URI#remove)
 
 ```
 DirectoryIndex html/index.html  # startpage
