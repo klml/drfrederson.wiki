@@ -4,9 +4,11 @@ For basic config values (filepathes, extensions) in `_drf/config.yml`.
 
 * __htmlextension__: filename extension for html output. Mostly '.html'.
 * __tplextension__: filename extension for [template](templates). Mostly '.html'.
+* __namespaceseparator__: separator in output html filename and there for in the URL. Mostly ':'.   
 * __metaseparator__: tag in pages to seperate content and config (`#meta#`).
+* __defaulttemplate__: used template name
+* __sourceexclude__: exclude files from generating. eg '.git'
 * __directory__: filepath for templates, text-source and target for html.
-
 
 ## Meta
 
