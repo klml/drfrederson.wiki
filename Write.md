@@ -9,7 +9,7 @@ Edit your website in different ways:
 
 * edit source files direct on the __filesystem__ and with your favourite text-editor. After editing call `./make.sh` in your CLI.
 * __webedit__ with the edit button on the page. After 'save' the single page will be created. If data2css (d2c) class `noedit` is set, webedit is veiled, but not prevented. You can use;
-  * with WYSIWYW-[editor](https://github.com/lepture/editor)
+  * with [simplemde-markdown-editor](https://github.com/NextStepWebs/simplemde-markdown-editor)
   * plain textarea
 * receive changes via __git__ (or other __DCVS__) and update the source and call make.php manually or with a hook.
 
