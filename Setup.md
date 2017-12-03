@@ -10,8 +10,7 @@ Run `./make.sh` or [_drf/make.php](_drf/make.php) for the first run.
 ```
 cd DIRECTORY/
 git clone https://github.com/klml/drfrederson.git ./ --recursive
-cp -r examples/* ./
-cp examples/.htaccess ./
+cp -r examples/. ./
 cp _drf/config.global.yml _drf/config.local.yml ## local config OPTIONAL
 ./make.sh
 ```
