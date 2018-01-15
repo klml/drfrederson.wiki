@@ -15,6 +15,5 @@ Edit your website in different ways:
 
 There is __no__ file and assethandling, just upload pictures and files in the target directory. There is no reason why a static-site-generator should copy files around. And if you wish some filehandling like renaming, image resizing and cropping, use a specialized software:
 * [jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload)
-* [timthumb](https://code.google.com/p/timthumb/) for resizing
 
 You can also edit [admin-settings](Administration).
