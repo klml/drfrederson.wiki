@@ -8,6 +8,9 @@ For basic config values (filepathes, extensions) in `_drf/config.yml`.
 * __defaulttemplate__: used template name
 * __sourceexclude__: exclude files from generating. eg '.git'
 * __directory__: filepath for templates, text-source and target for html.
+  * __area__: defines filepath for navigation, sidebar and footer; parts of the page always appear like the menu.
+
+
 
 ## Meta
 
@@ -34,7 +37,6 @@ Not used by drfrederson, but useful for templates:
 * __description__: meta description
 * __baseurl__: root url *http://example.com* or *http://example.com/mypage* for absolute URL inside the html. Works also with relative (leave empty).
 * __jsdelivrdomain__: all JS-libraries are loadedwith [jsdelivr.com](http://www.jsdelivr.com), but of course you can setup up your own jsdelivr-fork. (or use another lib source)
-* __area__: defines filepath for navigation, sidebar and footer; parts of the page always appear like the menu.
 * __css__: additional css with `url` on a local or external file, or `inline` with direct `<style>` directives.
 * __js__: additional js with `url` on a local or external file, or `inline` with direct `<script>` directives.
 * __jquery__: similar to `js` - `inline`, but with the standard jQuery document.ready (e.g `"$('.fancybox').fancybox();"`)
