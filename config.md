@@ -17,15 +17,23 @@ Metainformation ([template](templates), comments, meta-description, title etc) c
 * for __each page__ at the bottom of sourcefile after the `#meta#` (can be redefined in config 'ymlseparator').
 * or for each __directory__ in `meta.yml` or for the whole site in `source/`.
 
-For 'each page' and 'directory' can be done also with [Webedit](Write).
+For 'each page' and 'directory' can be set also with [webedit](Write).
 
+### functional
+Metatags with function in drfrederson:
+
+* __template__: used [template](templates)
+* __webedit__: prevents the [webedit](https://github.com/klml/drfrederson/wiki/Write) link. But it is still possible to post changes, this is no [[Security]].
+
+
+### free
+Not used by drfrederson, but useful for templates:
+ 
 * __pagetitle__: mostly used in [HTML Title Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title) for each page
 * __siteTitle__: also used in html title, but for the whole site 
 * __description__: meta description
 * __baseurl__: root url *http://example.com* or *http://example.com/mypage* for absolute URL inside the html. Works also with relative (leave empty).
 * __jsdelivrdomain__: all JS-libraries are loadedwith [jsdelivr.com](http://www.jsdelivr.com), but of course you can setup up your own jsdelivr-fork. (or use another lib source)
-* __template__: used [template](templates)
-* __webedit__: prevents the [webedit](https://github.com/klml/drfrederson/wiki/Write) link. But it is still possible to post changes, this is no [[Security]].
 * __comment__: allow comments TODO
 * __area__: defines filepath for navigation, sidebar and footer; parts of the page always appear like the menu.
 * __css__: additional css with `url` on a local or external file, or `inline` with direct `<style>` directives.
