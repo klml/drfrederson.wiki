@@ -1,7 +1,6 @@
 ## Config
 For basic config values (filepathes, extensions) in `_drf/config.yml`.
 
-
 * __htmlextension__: filename extension for html output. Mostly '.html'.
 * __tplextension__: filename extension for [template](templates). Mostly '.html'.
 * __namespaceseparator__: separator in output html filename and there for in the URL. Mostly ':'.   
@@ -35,7 +34,6 @@ Not used by drfrederson, but useful for templates:
 * __description__: meta description
 * __baseurl__: root url *http://example.com* or *http://example.com/mypage* for absolute URL inside the html. Works also with relative (leave empty).
 * __jsdelivrdomain__: all JS-libraries are loadedwith [jsdelivr.com](http://www.jsdelivr.com), but of course you can setup up your own jsdelivr-fork. (or use another lib source)
-* __comment__: allow comments TODO
 * __area__: defines filepath for navigation, sidebar and footer; parts of the page always appear like the menu.
 * __css__: additional css with `url` on a local or external file, or `inline` with direct `<style>` directives.
 * __js__: additional js with `url` on a local or external file, or `inline` with direct `<script>` directives.
