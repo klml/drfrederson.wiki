@@ -22,7 +22,8 @@ For 'each page' and 'directory' can be set also with [webedit](Write).
 ### functional
 Metatags with function in drfrederson:
 
-* __template__: used [template](templates)
+* __publish__ `false` prevents drfrederson from building pages (default: true).
+* __template__: used [template](templates) for rendering.
 * __webedit__: prevents the [webedit](https://github.com/klml/drfrederson/wiki/Write) link. But it is still possible to post changes, this is no [[Security]].
 
 
