@@ -8,7 +8,7 @@ All source code for content is stored in ''source/''. You can write files in
 Edit your website in different ways:
 
 * edit source files direct on the __filesystem__ and with your favourite text-editor. After editing call `./make.sh` in your CLI.
-* __webedit__ with the edit button on the page. After 'save' the single page will be created. If  meta-config `webwrite` webedit is veiled and prevented. You can use;
+* __webedit__ with the edit button on the page. After 'save' the single page will be created. You can use;
   * with [simplemde-markdown-editor](https://github.com/NextStepWebs/simplemde-markdown-editor)
   * plain textarea
 * receive changes via __git__ (or other __DCVS__) and update the source and call make.php manually or with a hook.
@@ -17,3 +17,11 @@ There is __no__ file and assethandling, just upload pictures and files in the ta
 * [jQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload)
 
 You can also edit [admin-settings](Administration).
+
+## Security
+
+[writesource.php](https://github.com/klml/drfrederson/blob/master/_drf/writesource.php) is not protected by any access control. For [[Security]] you have to hide the file `writesource.php` behind .htaccess or similar.   
+
+writesource.php works only with the global [globale configuration](config) `webwrite`. If its `true`, webedit is allowed.
+
+You can set `webwrite` in [meta configuration](config) **only to veil** and not to prevent webedit! 
