@@ -27,7 +27,7 @@ Metatags with function in drfrederson:
 * __publish__ `false` prevents drfrederson from building pages (default: true).
 * __template__: used [template](templates) for rendering.
 * __sidebar__: overwrites the [area](templates) `sidebar`.
-* __webedit__: prevents the [webedit](https://github.com/klml/drfrederson/wiki/Write) link. But it is still possible to post changes, this is no [[Security]].
+* __webedit__: prevents the [webedit](https://github.com/klml/drfrederson/wiki/Write). This is not a [[Security]] feature.
 
 ### free
 Not used by drfrederson, but useful for templates:
