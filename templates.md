@@ -21,16 +21,3 @@ For [webedit](Write) you must add the [HTML metatag](http://www.w3.org/wiki/HTML
 <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
 <meta name="dcterms.source" content=""/>
 ```
-
-To create a new page from 404, you must have at least inline js:
-
-```
-{{#meta.js}}
-  {{#inline}}
-    <script type="text/javascript">
-        {{{inline}}}
-    </script>
-  {{/inline}} 
-{{/meta.js}}
-
-```
