@@ -6,6 +6,7 @@ For basic config values (filepathes, extensions) in `_drf/config.yml`.
 * __namespaceseparator__: separator in output html filename and there for in the URL. Mostly ':'.   
 * __metaseparator__: tag in pages to seperate content and config (`#meta#`).
 * __defaulttemplate__: used template name
+* __gitsource__: pulls a git repo in source directors and creates pages only from new files.
 * __sourceexclude__: exclude files from generating. eg '.git'
 * __directory__: filepath for templates, text-source and target for html.
   * __area__: defines filepath for navigation, sidebar and footer; parts of the page always appear like the menu.
