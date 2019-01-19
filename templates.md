@@ -2,7 +2,7 @@ drfrederson is using [mustache](https://github.com/bobthecow/mustache.php), it i
 
 There are three bundle of data in the template:
 
-* *source* with raw content (e.g markdown) and [pathinfo](http://php.net/manual/de/function.pathinfo.php) from your sourcefile
+* *source* with raw content (e.g markdown), file modificationtime ```{{source.modificationtime}}```and [pathinfo](http://php.net/manual/de/function.pathinfo.php) from your sourcefile 
 * *meta* with all nested [configuration](config) from source directories and your page
 * *content* contains all html, structured in __areas__, according [wai-aria landmarks](http://www.w3.org/TR/wai-aria/roles#landmark). Area sourcefiles are defined in config, only the area 'main' is the page prose itself.
 
